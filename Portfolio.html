@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trexie May Cruda | Portfolio</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Portfolio<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="toggle-btn" onclick="toggleMode()"><i class='bx bx-moon'></i></button>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h3>Hello, It's Me</h3>
+        <h1>Trexie May Cruda</h1>
+        <p class="hero-subtitle">And I'm a <span>Aspiring Web Developer | BSIT Student</span></p>
+        <p class="hero-description">
+          I am a student from Davao del Norte State College passionate about creating clean, user-friendly, and visually appealing digital experiences.
+        </p>
+        
+        <div class="social-icons">
+          <a href="https://github.com/trexiemaycrudaa-netizen" target="_blank"><i class='bx bxl-github'></i></a>
+          <a href="mailto:trexiemaycrudaa@gmail.com"><i class='bx bx-envelope'></i></a>
+          <a href="#contact"><i class='bx bx-comment-detail'></i></a>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+        </div>
+      </div>
+
+      <div class="hero-image-container">
+        <div class="hexagon-shape">
+          <div class="hexagon-placeholder">
+            <i class='bx bx-code-alt'></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="card about-card">
+      <p>I am a Bachelor of Science in Information Technology (BSIT) student from Davao del Norte State College with a growing interest in UI design and web development. While I am still developing my skills and gaining experience, I am passionate about creating clean, user-friendly, and visually appealing digital experiences.</p>
+      <p>My experience comes primarily from academic projects where I have worked on website interfaces, database-driven systems, and graphic design layouts using tools such as Canva, HTML, CSS, JavaScript, and MySQL. These projects have helped me build a strong foundation in both design and development.</p>
+      <p>I believe that learning is a continuous process. I am always willing to improve, explore new technologies, accept feedback, and challenge myself with new projects that help me grow as a designer and future web developer.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill-badge"><i class='bx bx-palette'></i> UI/UX: Canva</div>
+      <div class="skill-badge"><i class='bx bx-code-block'></i> Frontend: HTML, CSS, JS</div>
+      <div class="skill-badge"><i class='bx bx-data' ></i> Database: MySQL</div>
+      <div class="skill-badge"><i class='bx bx-cog' ></i> Web Systems: CRUD Apps</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">My <span>Portfolio</span></h2>
+    <div class="projects-grid">
+
+      <div class="card project-card advanced-db">
+        <h3>Advanced Database Exercises</h3>
+        <p class="project-desc">A database-driven academic system for Advanced Database Management subject focusing on SQL automation, triggers, and foreign key contraints.</p>
+        
+        <div class="db-tasks">
+          <div class="task-group">
+            <h4><i class='bx bx-git-commit'></i> Stored Procedures</h4>
+            <a href="https://github.com/pajaganas004-lab/IT223/tree/main/TASK1" target="_blank">Task 1 - Stored Procedures</a>
+            <a href="https://github.com/pajaganas004-lab/IT223/tree/main/task" target="_blank">Task 2 - Stored Procedures</a>
+          </div>
+
+          <div class="task-group">
+            <h4><i class='bx bx-git-commit'></i> Triggers</h4>
+            <a href="https://github.com/trexiemaycrudaa-netizen/IT223_Task2" target="_blank">Task 1 - Triggers</a>
+            <a href="https://github.com/pajaganas004-lab/IT223/tree/main/TRIGGER%20TASK%202" target="_blank">Task 2 - Triggers</a>
+          </div>
+
+          <div class="task-group">
+            <h4><i class='bx bx-git-commit'></i> Foreign Key Constraints</h4>
+            <a href="https://github.com/trexiemaycrudaa-netizen/IT223_TASK" target="_blank">Task 1 - FKC</a>
+            <a href="https://github.com/trexiemaycrudaa-netizen/IT223_Task_2" target="_blank">Task 2 - FKC</a>
+          </div>
+        </div>
+        <p class="summary-text">These tasks demonstrates advanced SQL concepts including automation, optimization, and structured database design.</p>
+      </div>
+
+      <div class="card project-card functional-card">
+        <div class="project-meta">
+          <h3>Student Clearance System</h3>
+          <p>Web system with PHP + MySQL admin features and CRUD functions.</p>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1-iG9iZDcsS25DZrme_OifGVld4HPj-Cs?usp=sharing" target="_blank" class="btn link-btn">
+          View Project Folder <i class='bx bx-link-external'></i>
+        </a>
+      </div>
+
+      <div class="card project-card functional-card">
+        <div class="project-meta">
+          <h3>Barangay Complaint System</h3>
+          <p>A merged academic project for OOP, Web Development, and Information System subjects. The system allows residents to submit complaints and track their status while administrators manage reports and resolutions.</p>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1vHwvc_6oLu8nBfNGhLSG4ShMnNhXtLuY?usp=drive_link" target="_blank" class="btn link-btn">
+          View Project Folder <i class='bx bx-link-external'></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card education-card">
+      <div class="edu-icon"><i class='bx bx-graduation'></i></div>
+      <div>
+        <h3>Bachelor of Science in Information Technology</h3>
+        <p>Davao del Norte State College</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact <span>Me</span></h2>
+    <div class="contact-container">
+      <div class="contact-details">
+        <h3>Let's Connect</h3>
+        <p>Have a question or want to work together on an academic assignment or development project?</p>
+        <div class="contact-item">
+          <i class='bx bx-envelope'></i>
+          <div>
+            <span>Email me directly</span>
+            <a href="mailto:trexiemaycrudaa@gmail.com">trexiemaycrudaa@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" onsubmit="event.preventDefault();">
+        <div class="input-group">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <textarea rows="5" placeholder="Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Trexie May Cruda | All Rights Reserved.</p>
+    <p>GitHub: <a href="https://github.com/trexiemaycrudaa-netizen" target="_blank">trexiemaycrudaa-netizen</a></p>
+  </footer>
+
+  <script>
+    function toggleMode(){
+      document.body.classList.toggle("light-theme");
+      const icon = document.querySelector('.toggle-btn i');
+      if(document.body.classList.contains('light-theme')) {
+        icon.className = "bx bx-sun";
+      } else {
+        icon.className = "bx bx-moon";
+      }
+    }
+  </script>
+</body>
+</html>
